@@ -1,5 +1,7 @@
 # MCP SDK
 mcp>=1.6.0
+# FastMCP wrapper (pinned to 2.x to match current uv/uvx behavior)
+fastmcp>=2.10,<3.0
 
 # HTTP Client
 httpx>=0.25.0

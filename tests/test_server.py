@@ -31,7 +31,7 @@ class TestServer(unittest.TestCase):
         mock_parser.parse_args.return_value = mock_args
         mock_setup_argparser.return_value = mock_parser
         
-        mock_server_config = {"name": "test-server", "version": "1.0.0"}
+        mock_server_config = {"name": "test-server"}
         mock_configure_server.return_value = mock_server_config
         
         mock_transport_type = "http"
