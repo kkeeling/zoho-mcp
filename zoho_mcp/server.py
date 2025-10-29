@@ -112,7 +112,8 @@ def configure_server(args: argparse.Namespace) -> Dict[str, Any]:
     # Prepare server configuration
     server_config = {
         "name": "zoho-books",
-        # "version": "1.0.0",  # Removed: FastMCP 3.x+ doesn't support version kwarg
+        # Note: Current FastMCP 2.x (installed via uv/uvx) rejects version= kwarg in constructor.
+        # Version is tracked in project metadata instead.
     }
 
     return server_config
