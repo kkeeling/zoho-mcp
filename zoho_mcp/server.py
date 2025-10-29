@@ -112,7 +112,7 @@ def configure_server(args: argparse.Namespace) -> Dict[str, Any]:
     # Prepare server configuration
     server_config = {
         "name": "zoho-books",
-        "version": "1.0.0",
+        # "version": "1.0.0",  # Removed: FastMCP 3.x+ doesn't support version kwarg
     }
 
     return server_config
