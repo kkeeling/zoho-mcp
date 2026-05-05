@@ -29,6 +29,20 @@ from .items import list_items, create_item, get_item, update_item
 # Import sales order management tools
 from .sales import list_sales_orders, create_sales_order, get_sales_order, update_sales_order, convert_to_invoice
 
+# Import banking tools
+from .banking import (
+    list_bank_accounts,
+    list_bank_transactions,
+    get_bank_transaction,
+    categorize_as_expense,
+    categorize_as_income,
+    categorize_as_transfer,
+    list_chart_of_accounts,
+    unmatch_transaction,
+    recategorize_expense,
+    create_account,
+)
+
 __all__ = [
     # API utilities
     "zoho_api_request",
@@ -53,4 +67,9 @@ __all__ = [
     
     # Sales order management tools
     "list_sales_orders", "create_sales_order", "get_sales_order", "update_sales_order", "convert_to_invoice",
+
+    # Banking tools
+    "list_bank_accounts", "list_bank_transactions", "get_bank_transaction",
+    "categorize_as_expense", "categorize_as_income", "categorize_as_transfer",
+    "list_chart_of_accounts", "unmatch_transaction", "recategorize_expense", "create_account",
 ]

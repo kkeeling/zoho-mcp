@@ -84,8 +84,17 @@ def register_tools(mcp_server: FastMCP) -> None:
     mcp_server.add_tool(tools.update_sales_order)
     mcp_server.add_tool(tools.convert_to_invoice)
 
-    # These tools will be registered in future tasks
-    # ...
+    # Register banking tools
+    mcp_server.add_tool(tools.list_bank_accounts)
+    mcp_server.add_tool(tools.list_bank_transactions)
+    mcp_server.add_tool(tools.get_bank_transaction)
+    mcp_server.add_tool(tools.categorize_as_expense)
+    mcp_server.add_tool(tools.categorize_as_income)
+    mcp_server.add_tool(tools.categorize_as_transfer)
+    mcp_server.add_tool(tools.list_chart_of_accounts)
+    mcp_server.add_tool(tools.unmatch_transaction)
+    mcp_server.add_tool(tools.recategorize_expense)
+    mcp_server.add_tool(tools.create_account)
 
 
 def configure_server(args: argparse.Namespace) -> Dict[str, Any]:
