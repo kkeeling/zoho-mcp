@@ -90,6 +90,8 @@ For local development in Claude Desktop:
 
 **Sales Orders**: create_sales_order, update_sales_order, convert_to_invoice, list_sales_orders, get_sales_order
 
+**Banking**: list_bank_accounts, list_bank_transactions, get_bank_transaction, categorize_as_expense, categorize_as_income, categorize_as_transfer, list_chart_of_accounts, unmatch_transaction, recategorize_expense, create_account
+
 ### Resources
 
 - **dashboard://summary** - Business metrics overview
