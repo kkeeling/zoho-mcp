@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/kkeeling-zoho-mcp-badge.png)](https://mseep.ai/app/kkeeling-zoho-mcp)
+
 # Zoho Books MCP Server
 
 Connect your Zoho Books account to AI assistants like Claude Desktop through the Model Context Protocol (MCP).
